@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T11:08:00+07:00
 title: "A minimal Application"
-group: ""
+group: "Phyton"
 sorts: 1
 terms: "programing"
 owner: Najwa Hayah Nufus
