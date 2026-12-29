@@ -9,58 +9,23 @@ description: "menjelaskan Perutean (Routing) yang ada flask"
 ---
 
 ## General
-
-Perutean (Routing) pada Flask digunakan untuk menghubungkan URL dengan fungsi tertentu dalam aplikasi web. Dengan adanya routing, pengguna dapat mengakses halaman berdasarkan alamat URL yang telah ditentukan. 
-Flask menggunakan decorator @app.route() untuk menentukan alamat URL dan fungsi yang akan dijalankan ketika halaman tersebut dibuka.
+Aplikasi web modern menggunakan URL yang bermakna untuk membantu pengguna. Pengguna cenderung lebih menyukai sebuah halaman dan kembali lagi jika halaman tersebut menggunakan URL bermakna yang bisa mereka ingat dan gunakan untuk mengunjungi halaman itu secara langsung. Gunakan decorator route() untuk mengikat sebuah fungsi ke sebuah URL. Anda bisa melakukan lebih banyak lagi! Anda bisa membuat bagian dari URL menjadi dinamis dan memasang beberapa aturan pada satu fungsi.
 
 ## Attribute
-
-- app.route() : Digunakan untuk menghubungkan URL dengan fungsi.
-- / : Menunjukkan halaman utama aplikasi.
-- def : Digunakan untuk mendefinisikan fungsi Python.
-- return : Digunakan untuk mengembalikan hasil atau tampilan halaman.
-- index() : Fungsi untuk menampilkan halaman utama.
-- hello() : Fungsi untuk menampilkan halaman sapaan.
+- Decorator: route()
+- URL pada contoh: / dan /hello
+- Fungsi pada contoh: index() dan hello()
 
 ## Example
-
-###  code snipet 1
-
-from flask import Flask
-
-app = Flask(__name__)
-
-@app.route("/")
-def index():
-    return "Selamat Datang di Website Saya!"
-
-@app.route("/profil")
-def profil():
-    return "Ini adalah halaman profil."
-
-@app.route("/kontak")
-def kontak():
-    return "Silakan hubungi kami melalui halaman kontak."
-
-if __name__ == "__main__":
-    app.run(debug=True)
-
-###  code snipet 2
-
-
-###  code snipet 3
-
-
-###  code snipet 4
-
-
-###  code snipet 5
-
+### @app.route('/hello')
+def hello():
+    return 'Hello, World'
+Untuk menghubungkan URL /hello dengan fungsi hello.    
+   
 ## Security and Privacy
 Routing perlu diperhatikan dari sisi keamanan karena setiap URL dapat memberikan akses ke fungsi tertentu dalam aplikasi. Oleh karena itu, halaman yang berisi informasi pribadi atau fitur khusus perlu diberikan pembatasan akses agar tidak dapat dibuka oleh pengguna yang tidak berwenang.
 
 ## Technical Summary
-
 - Bahasa pemrograman: Python.
 - Framework: Flask.
 - Fitur: URL Routing.
@@ -68,11 +33,11 @@ Routing perlu diperhatikan dari sisi keamanan karena setiap URL dapat memberikan
 - Fungsi: Menghubungkan URL dengan fungsi aplikasi.
 - Output: Halaman web berdasarkan URL.
 
-## Spesifications
-
 ## Compability
-
 Routing Flask dapat digunakan bersama HTML, CSS, JavaScript, dan template Jinja untuk membangun halaman web yang lebih interaktif.
+
+## Reference
+Pallets. (n.d.). Welcome to Flask. https://flask.palletsprojects.com/en/stable/
 
 ## Reference
 
