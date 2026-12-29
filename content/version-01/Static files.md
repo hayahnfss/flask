@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T09:00:00+07:00
 title: "Static files"
-group: ""
+group: "Phython"
 sorts: 9
 terms: "programing"
 owner: Najwa Hayah Nufus
@@ -9,44 +9,36 @@ description: "menjelaskan file statis yang ada flask"
 ---
 
 ## General
-File statis adalah file yang digunakan untuk mendukung tampilan dan fungsi sebuah aplikasi web, seperti CSS dan JavaScript. Di Flask, file-file ini disimpan di folder khusus bernama static. Folder tersebut bisa diletakkan di dalam paket aplikasi atau di samping modul aplikasi. Untuk memanggil file statis agar bisa digunakan di halaman web, Flask menyediakan fungsi url_for() dengan endpoint static. Contohnya, jika ingin memanggil file style.css, kita bisa menggunakan url_for('static', filename='style.css').
+Aplikasi web dinamis juga butuh berkas statis, dan biasanya dari situlah berkas CSS dan JavaScript berasal. Idealnya server web diatur untuk menyajikan berkas itu, tapi selama pengembangan, Flask juga bisa melakukannya. Tinggal buat folder bernama static di dalam package atau di sebelah modul, nanti folder itu tersedia di /static pada aplikasi.
 
 ## Attribute
-- Nama Fitur = Static Files
-- Framework = Flask
-- Folder Penyimpanan = static
-- Jenis File = CSS dan JavaScript
-- Endpoint = static
-- Fungsi URL = url_for()
-- Nama File = style.css
-- Lokasi File = static/style.css
+- Nama folder = static
+- Alamat pada aplikasi = /static
+- Nama endpoint = 'static'
+- Nama berkas pada contoh = style.css
 
 ## Example
 
-###  code snipet 1
+###  url_for('static', filename='style.css')
 
-###  code snipet 2
+Kode ini dipakai untuk membuat URL berkas style.css.
 
-###  code snipet 3
+###  'static'
 
-###  code snipet 4
+Ini nama endpoint khusus untuk membuat URL berkas statis.
 
-###  code snipet 5
+###  static
 
+Folder ini dibuat di dalam package atau di sebelah modul.
 
-## Security and Privacy
+###  static/style.css
 
-
+Di sinilah berkas style.css harus disimpan dalam sistem berkas.
 
 ## Technical Summary
-
-- Bahasa pemrograman: Python.
-- Framework: Flask.
-- Fitur: HTTP Methods.
-- Metode utama: GET dan POST.
-- Decorator: @app.route(), @app.get(), dan @app.post().
-- Input: Parameter URL dan data formulir.
-- Output: Halaman web sesuai metode permintaan.
+- Topik = Berkas statis
+- Membuat URL = url_for() dengan endpoint 'static'
+- Saat pengembangan = Flask bisa menyajikan berkas statis
 
 ## Spesifications
 - Directory = static
@@ -57,10 +49,9 @@ File statis adalah file yang digunakan untuk mendukung tampilan dan fungsi sebua
 - File Path = static/style.css
 
 ## Compability
-
+- Flask
+- CSS
+- JavaScript
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
-
 Pallets. (n.d.). Welcome to Flask. https://flask.palletsprojects.com/en/stable/
