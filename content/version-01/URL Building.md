@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T09:00:00+07:00
 title: "URL Building"
-group: ""
+group: "Phython"
 sorts: 7
 terms: "programing"
 owner: Najwa Hayah Nufus
