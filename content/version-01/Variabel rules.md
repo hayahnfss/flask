@@ -52,7 +52,7 @@ Untuk membuat bagian URL menjadi variabel, dengan atau tanpa converter.
 - Penanda variabel = <variable_name>
 - Penentu tipe = <converter:variable_name>
 - Tipe bawaan = string
-
+- 
 ## Reference
 Pallets. (n.d.). Welcome to Flask. https://flask.palletsprojects.com/en/stable/
-ts. (n.d.). Welcome to Flask. https://flask.palletsprojects.com/en/stable/
+
