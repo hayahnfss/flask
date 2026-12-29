@@ -1,11 +1,11 @@
 ---
-date: 2026-12-29T09:00:00+07:00
-title: "A Minimal Application"
+date: 2026-12-24T09:00:00+07:00
+title: "A minimal Application"
 group: ""
 sorts: 1
 terms: "programing"
 owner: Najwa Hayah Nufus
-description: "menejlaskan A Minimal Application dari flask"
+description: "menjelaskan A minimal Application dari flask"
 ---
 
 ## General
@@ -22,42 +22,28 @@ Untuk membuat aplikasi Flask yang paling sederhana, kita perlu mengimpor kelas F
 - --host : Digunakan untuk menentukan alamat jaringan server.
 ## Example
 
-###  code snipet 1
+###  from flask import Flask 
+Kode ini digunakan untuk mengimpor kelas Flask agar dapat digunakan dalam pembuatan aplikasi web.
 
-from flask import Flask
 
-###  code snipet 2
+###  app = Flask(__name__)
+Kode ini digunakan untuk membuat aplikasi Flask. Variabel __name__ membantu Flask menentukan lokasi modul aplikasi.
 
-app = Flask(__name__)
-
-###  code snipet 3
-
-@app.route("/")
+###  @app.route("/")
 def hello_world():
     return "<p>Hello, World!</p>"
+Kode ini digunakan untuk menentukan halaman utama dan menampilkan pesan Hello, World! pada browser.
 
-###  code snipet 4
+###  flask --app hello run
+Perintah ini dijalankan melalui terminal untuk membuka aplikasi hello.py di alamat http://127.0.0.1:5000.
 
-flask --app hello run
-
-###  code snipet 5
-
-flask run --host=0.0.0.0
+###  flask run --host=0.0.0.0
+Perintah ini digunakan agar server pengembangan dapat menerima koneksi dari perangkat lain dalam jaringan.
 
 ## Security and Privacy
 
 Pada pengaturan awal, server Flask hanya dapat diakses melalui komputer sendiri. Hal ini bertujuan untuk menjaga keamanan aplikasi, terutama ketika mode debugging digunakan. 
 Penggunaan server secara eksternal perlu memperhatikan keamanan dan privasi karena aplikasi dapat diakses oleh perangkat lain dalam jaringan.
 
-## Technical Summary
-
-## Spesifications
-
-
-## Compability
-
-
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-
 Pallets. (n.d.). Welcome to Flask. https://flask.palletsprojects.com/en/stable/
