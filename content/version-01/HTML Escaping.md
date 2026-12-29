@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T09:00:00+07:00
 title: "HTML Escaping"
-group: ""
+group: "Phython"
 sorts: 3
 terms: "programing"
 owner: Najwa Hayah Nufus
@@ -15,6 +15,19 @@ Saat mengembalikan HTML (jenis respons bawaan di Flask), setiap nilai dari pengg
 - Fungsi: escape()
 - Route pada contoh: /hello
 - Parameter URL: name
+
+## Example
+###  from flask import request
+from markupsafe import escape
+Untuk mengambil request dari Flask dan escape dari MarkupSafe.
+
+### @app.route("/hello")
+def hello():
+Untuk membuat halaman yang bisa diakses lewat alamat /hello.
+
+### name = request.args.get("name", "Flask")
+
+Untuk mengambil nilai name dari URL. Jika tidak ada, nilai yang dipakai adalah Flask.
 
 ## Technical Summary
 - Jenis respons bawaan Flask =	HTML
