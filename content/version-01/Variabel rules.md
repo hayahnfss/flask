@@ -9,106 +9,50 @@ description: "menjelaskan Variabel rules yang ada flask"
 ---
 
 ## General
-Standard Variables pada Flask digunakan untuk membuat URL yang bersifat dinamis. Dengan menggunakan variabel pada URL, pengguna dapat memasukkan data yang nantinya akan diterima oleh fungsi. Flask juga menyediakan beberapa jenis konverter untuk menentukan tipe data yang digunakan pada URL.
+Di URL, kita bisa bikin bagian yang isinya berubah-ubah. Caranya tinggal tandai bagian itu pakai `<variable_name>`, nanti nilainya diterima sama fungsi sebagai argumen kata kunci (*keyword argument*). Kalau mau tipe datanya ditentukan, bisa juga ditambah *converter*, jadi penulisannya `<converter:variable_name>`.
 
 ## Attribute
-
-- string : Digunakan untuk menerima data berupa teks tanpa garis miring.
-- int : Digunakan untuk menerima bilangan bulat positif.
-- float : Digunakan untuk menerima bilangan desimal positif.
-- path : Digunakan untuk menerima teks yang mengandung garis miring.
-- uuid : Digunakan untuk menerima data dengan format UUID.
+- string = (bawaan) menerima teks apa pun tanpa garis miring
+- int = menerima bilangan bulat positif
+- float = menerima nilai pecahan (floating point) positif
+- path = seperti string, tetapi juga menerima garis miring
+- uuid = menerima string UUID
 
 ## Example
 
-###  code snipet 1
+###  from markupsafe import escape
 
-from flask import Flask
-from markupsafe import escape
+Untuk mengambil fungsi escape dari MarkupSafe.
 
+###  @app.route('/user/<username>')
+def show_user_profile(username):
+    return f'User {escape(username)}'
+    
+kode ini untuk menampilkan nama pengguna dari URL.
 app = Flask(__name__)
 
-@app.route("/mahasiswa/<nama>")
-def mahasiswa(nama):
-    return f"Selamat datang, {escape(nama)}!"
+###  @app.route('/post/<int:post_id>')
+def show_post(post_id):
+    return f'Post {post_id}'
 
-if __name__ == "__main__":
-    app.run()
+kode ini Untuk menampilkan postingan berdasarkan ID berupa bilangan bulat.
+### @app.route('/path/<path:subpath>')
+def show_subpath(subpath):
+    return f'Subpath {escape(subpath)}'
 
-###  code snipet 2
+kode ini Untuk menampilkan bagian URL setelah /path/.
 
-from flask import Flask
+###  <variable_name>
+<converter:variable_name>
 
-app = Flask(__name__)
-
-@app.route("/buku/<int:jumlah>")
-def buku(jumlah):
-    total = jumlah + 10
-    return f"Jumlah buku setelah ditambah: {total}"
-
-if __name__ == "__main__":
-    app.run()
-
-###  code snipet 3
-
-from flask import Flask
-
-app = Flask(__name__)
-
-@app.route("/harga/<float:diskon>")
-def harga(diskon):
-    harga_awal = 100000
-    total = harga_awal - (harga_awal * diskon / 100)
-    return f"Harga setelah diskon: Rp{total:,.0f}"
-
-if __name__ == "__main__":
-    app.run()
-
-###  code snipet 4
-
-from flask import Flask
-from markupsafe import escape
-
-app = Flask(__name__)
-
-@app.route("/koleksi/<path:lokasi>")
-def koleksi(lokasi):
-    return f"Lokasi koleksi buku: {escape(lokasi)}"
-
-if __name__ == "__main__":
-    app.run()
-
-###  code snipet 5
-
-from flask import Flask
-
-app = Flask(__name__)
-
-@app.route("/anggota/<uuid:id_anggota>")
-def anggota(id_anggota):
-    return f"ID anggota perpustakaan: {id_anggota}"
-
-if __name__ == "__main__":
-    app.run()
-
-## Security and Privacy
+Untuk membuat bagian URL menjadi variabel, dengan atau tanpa converter.
 
 ## Technical Summary
-
-- Bahasa pemrograman: Python.
-- Framework: Flask.
-- Fitur: Standard Variables.
-- Decorator: @app.route().
-- Jenis konverter: string, int, float, path, dan uuid.
-- Fungsi: Membuat URL dinamis berdasarkan tipe data.
-
-## Spesifications
-
-## Compability
-
-Standard Variables dapat digunakan pada aplikasi Flask berbasis Python dan diakses melalui browser. Fitur ini dapat diterapkan pada berbagai aplikasi web yang membutuhkan URL dinamis.
+- Topik = Aturan variabel pada URL
+- Penanda variabel = <variable_name>
+- Penentu tipe = <converter:variable_name>
+- Tipe bawaan = string
 
 ## Reference
-list of reference for documentation compilation, Use APA Style of citation
-
 Pallets. (n.d.). Welcome to Flask. https://flask.palletsprojects.com/en/stable/
+ts. (n.d.). Welcome to Flask. https://flask.palletsprojects.com/en/stable/
