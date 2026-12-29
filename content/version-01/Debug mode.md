@@ -1,7 +1,7 @@
 ---
 date: 2026-12-29T09:00:00+07:00
 title: "debug mode "
-group: ""
+group: "Phython"
 sorts: 2
 terms: "programing"
 owner: Najwa Hayah Nufus
@@ -16,6 +16,25 @@ server akan otomatis memuat ulang ketika terjadi perubahan kode dan menampilkan 
 Opsi: --debug
 Alamat server pada contoh: http://127.0.0.1:5000
 Perlindungan debugger: PIN
+
+## Example
+###  flask --app hello run --debug
+kode ini Untuk menjalankan aplikasi hello dengan mode debug aktif.
+
+###  Running on http://127.0.0.1:5000
+kode ini Untuk memberi tahu alamat tempat aplikasi bisa dibuka di browser.
+
+### Debugger PIN: nnn-nnn-nnn
+Untuk membuka akses ke debugger. nnn-nnn-nnn hanya contoh format PIN.
+
+###  return 'Hello ' + name
+
+Untuk menampilkan teks "Hello" diikuti nama. Kode ini error karena name kosong (None).
+
+###  >>> type(name)
+<type 'NoneType'>
+
+Untuk mengecek tipe data name di konsol debugger. Hasilnya NoneType, artinya name tidak berisi nilai.
 
 ## Security and Privacy
 Mode debug memiliki risiko keamanan karena debugger memungkinkan eksekusi kode Python melalui browser.
