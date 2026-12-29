@@ -9,54 +9,26 @@ description: "menjelaskan HTML Escaping yang ada flask"
 ---
 
 ## General
-
-HTML Escaping pada Flask digunakan untuk mengubah karakter khusus dalam HTML agar ditampilkan sebagai teks pada browser.
- Proses ini dapat dilakukan secara manual menggunakan fungsi escape() dari MarkupSafe atau secara otomatis melalui template Jinja.
+Saat mengembalikan HTML (jenis respons bawaan di Flask), setiap nilai dari pengguna yang ditampilkan pada output wajib di-escape untuk mencegah serangan injeksi. Template HTML yang dirender dengan Jinja, yang akan diperkenalkan nanti, melakukan hal ini secara otomatis. Fungsi escape() juga dapat digunakan secara manual. Fungsi ini tidak disertakan di sebagian besar contoh agar lebih ringkas, tetapi kita harus selalu memperhatikan cara Anda menggunakan data yang tidak tepercaya.
 
 ## Attribute
-
-- request : Digunakan untuk mengambil data dari permintaan pengguna.
-- escape() : Digunakan untuk mengubah karakter khusus HTML menjadi teks.
-- request.args.get() : Digunakan untuk mengambil nilai dari parameter URL.
-- hello() : Fungsi yang menampilkan pesan berdasarkan nama pengguna.
-- name : Variabel yang menyimpan nama pengguna.
-
-## Example
-
-###  code snipet 1
-
-
-###  code snipet 2
-
-
-###  code snipet 3
-
-
-###  code snipet 4
-
-
-###  code snipet 5
-
-## Security and Privacy
-
-
+- Fungsi: escape()
+- Route pada contoh: /hello
+- Parameter URL: name
 
 ## Technical Summary
-
-- Bahasa pemrograman: Python.
-- Framework: Flask.
-- Library: MarkupSafe.
-- Fungsi utama: escape().
-- Output: Teks HTML pada browser.
-
-## Spesifications
+- Jenis respons bawaan Flask =	HTML
+- Fungsi pengaman	= escape()
+- Escaping otomatis	= Template Jinja
+- Tujuan	Mencegah = serangan injeksi
 
 ## Compability
-
-HTML Escaping dapat digunakan pada aplikasi Flask dengan bantuan MarkupSafe dan template Jinja.
+- Flask
+- MarkupSafe
+- Jinja
+- HTML
+- Browser
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
 
 Pallets. (n.d.). Welcome to Flask. https://flask.palletsprojects.com/en/stable/
