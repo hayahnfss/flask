@@ -1,6 +1,6 @@
 ---
-date: 2026-12-24T09:00:00+07:00
-title: "debug mode"
+date: 2026-12-29T09:00:00+07:00
+title: "debug mode "
 group: ""
 sorts: 2
 terms: "programing"
@@ -14,24 +14,9 @@ Mode Debug pada Flask digunakan untuk membantu pengembang dalam menemukan kesala
 server akan otomatis memuat ulang ketika terjadi perubahan kode dan menampilkan informasi kesalahan melalui debugger interaktif di browser.
 
 ## Attribute
-- --debug : Digunakan untuk mengaktifkan mode debug pada Flask.
-- flask run : Digunakan untuk menjalankan server pengembangan Flask.
-- --app : Digunakan untuk menentukan aplikasi Flask yang akan dijalankan.
-- Debugger PIN : Digunakan sebagai perlindungan akses pada debugger interaktif.
-
-## Example
-
-###  code snipet 1
-
-###  code snipet 2
-
-###  code snipet 3
-
-
-###  code snipet 4
-
-
-###  code snipet 5
+Opsi: --debug
+Alamat server pada contoh: http://127.0.0.1:5000
+Perlindungan debugger: PIN
 
 ## Security and Privacy
 
@@ -48,12 +33,8 @@ Meskipun dilindungi dengan PIN, mode debug tidak disarankan untuk digunakan pada
 - Fitur tambahan: Auto reload dan debugger interaktif.
 - Alamat default: http://127.0.0.1:5000.
 
-## Spesifications
-
 ## Compability
-
 Mode debug dapat digunakan pada aplikasi Flask yang dijalankan melalui terminal dan menampilkan informasi kesalahan melalui browser.
-## Reference
-list of reference for documentation compilation, Use APA Style of citation
 
+## Reference
 Pallets. (n.d.). Welcome to Flask. https://flask.palletsprojects.com/en/stable/
