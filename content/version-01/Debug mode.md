@@ -28,12 +28,10 @@ kode ini Untuk memberi tahu alamat tempat aplikasi bisa dibuka di browser.
 Untuk membuka akses ke debugger. nnn-nnn-nnn hanya contoh format PIN.
 
 ###  return 'Hello ' + name
-
 Untuk menampilkan teks "Hello" diikuti nama. Kode ini error karena name kosong (None).
 
 ###  >>> type(name)
 <type 'NoneType'>
-
 Untuk mengecek tipe data name di konsol debugger. Hasilnya NoneType, artinya name tidak berisi nilai.
 
 ## Security and Privacy
