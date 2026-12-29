@@ -20,11 +20,10 @@ Untuk membuat aplikasi Flask yang paling sederhana, kita perlu mengimpor kelas F
 - hello_world() : Fungsi yang menampilkan pesan pada browser.
 - --app : Digunakan untuk menentukan nama aplikasi yang akan dijalankan.
 - --host : Digunakan untuk menentukan alamat jaringan server.
+- 
 ## Example
-
 ###  from flask import Flask 
 Kode ini digunakan untuk mengimpor kelas Flask agar dapat digunakan dalam pembuatan aplikasi web.
-
 
 ###  app = Flask(__name__)
 Kode ini digunakan untuk membuat aplikasi Flask. Variabel __name__ membantu Flask menentukan lokasi modul aplikasi.
@@ -41,7 +40,6 @@ Perintah ini dijalankan melalui terminal untuk membuka aplikasi hello.py di alam
 Perintah ini digunakan agar server pengembangan dapat menerima koneksi dari perangkat lain dalam jaringan.
 
 ## Security and Privacy
-
 Pada pengaturan awal, server Flask hanya dapat diakses melalui komputer sendiri. Hal ini bertujuan untuk menjaga keamanan aplikasi, terutama ketika mode debugging digunakan. 
 Penggunaan server secara eksternal perlu memperhatikan keamanan dan privasi karena aplikasi dapat diakses oleh perangkat lain dalam jaringan.
 
