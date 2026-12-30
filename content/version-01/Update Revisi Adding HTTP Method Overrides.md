@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T09:00:00+07:00
+date: 2026-12-29T09:11:08+07:00
 title: "Adding HTTP Method Overrides"
 group: "Python"
 sorts: 8
