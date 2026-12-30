@@ -10,8 +10,7 @@ description: "menjelaskan A minimal Application dari flask"
 
 ## General
 Flask merupakan framework Python yang dapat digunakan untuk membuat aplikasi web. 
-Untuk membuat aplikasi Flask yang paling sederhana, kita perlu mengimpor kelas Flask, membuat instance aplikasi, dan menentukan URL menggunakan route().
- Aplikasi ini akan menampilkan pesan “Hello, World!” pada browser ketika dijalankan.
+Untuk membuat aplikasi Flask yang paling sederhana, kita perlu mengimpor kelas Flask, membuat instance aplikasi, dan menentukan URL menggunakan route().Aplikasi ini akan menampilkan pesan “Hello, World!” pada browser ketika dijalankan.
 ## Attribute
 - Flask : Kelas yang digunakan untuk membuat aplikasi Flask.
 - app : Variabel yang menyimpan instance aplikasi Flask.
@@ -31,6 +30,7 @@ Kode ini digunakan untuk mengimpor kelas Flask agar dapat digunakan dalam pembua
 app = Flask(__name__)
 ```
 Kode ini digunakan untuk membuat aplikasi Flask. Variabel __name__ membantu Flask menentukan lokasi modul aplikasi.
+
 ```
 @app.route("/")
 def hello_world():
@@ -41,6 +41,7 @@ Kode ini digunakan untuk menentukan halaman utama dan menampilkan pesan Hello, W
 flask --app hello run
 ```
 Perintah ini dijalankan melalui terminal untuk membuka aplikasi hello.py di alamat http://127.0.0.1:5000.
+
 
 ```
 flask run --host=0.0.0.0
