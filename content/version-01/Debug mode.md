@@ -18,20 +18,19 @@ Alamat server pada contoh: http://127.0.0.1:5000
 Perlindungan debugger: PIN
 
 ## Example
-###  flask --app hello run --debug
+```
+flask --app hello run --debug
+```
 kode ini Untuk menjalankan aplikasi hello dengan mode debug aktif.
 
-###  Running on http://127.0.0.1:5000
-kode ini Untuk memberi tahu alamat tempat aplikasi bisa dibuka di browser.
-
-### Debugger PIN: nnn-nnn-nnn
-Untuk membuka akses ke debugger. nnn-nnn-nnn hanya contoh format PIN.
-
-###  return 'Hello ' + name
+```
+return 'Hello ' + name
+```
 Untuk menampilkan teks "Hello" diikuti nama. Kode ini error karena name kosong (None).
 
-###  >>> type(name)
+```
 <type 'NoneType'>
+```
 Untuk mengecek tipe data name di konsol debugger. Hasilnya NoneType, artinya name tidak berisi nilai.
 
 ## Security and Privacy
