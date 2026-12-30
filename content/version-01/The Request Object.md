@@ -23,7 +23,7 @@ from flask import request
 Kode ini mengambil objek request dari modul flask supaya bisa dipakai.
 
 ```
-### @app.route('/login', methods=['POST', 'GET'])
+@app.route('/login', methods=['POST', 'GET'])
 def login():
 ```
 Kode ini membuat alamat /login yang menerima metode POST dan GET. Saat alamat itu diakses, fungsi login() dijalankan.
