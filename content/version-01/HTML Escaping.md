@@ -17,15 +17,21 @@ Saat mengembalikan HTML (jenis respons bawaan di Flask), setiap nilai dari pengg
 - Parameter URL: name
 
 ## Example
-###  from flask import request
+```
+from flask import request
+```
 from markupsafe import escape
 Untuk mengambil request dari Flask dan escape dari MarkupSafe.
 
-### @app.route("/hello")
+```
+@app.route("/hello")
 def hello():
+```
 Untuk membuat halaman yang bisa diakses lewat alamat /hello.
 
-### name = request.args.get("name", "Flask")
+```
+name = request.args.get("name", "Flask")
+```
 
 Untuk mengambil nilai name dari URL. Jika tidak ada, nilai yang dipakai adalah Flask.
 
