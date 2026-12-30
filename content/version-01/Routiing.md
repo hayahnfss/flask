@@ -17,9 +17,11 @@ Aplikasi web modern menggunakan URL yang bermakna untuk membantu pengguna. Pengg
 - Fungsi pada contoh: index() dan hello()
 
 ## Example
-### @app.route('/hello')
+```
+@app.route('/hello')
 def hello():
     return 'Hello, World'
+```
 Untuk menghubungkan URL /hello dengan fungsi hello.    
    
 ## Security and Privacy
