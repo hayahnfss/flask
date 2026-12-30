@@ -17,28 +17,32 @@ Dua aturan pada contoh berbeda dalam penggunaan garis miring di akhir (trailing 
 - URL tanpa garis miring di akhir = /about
   
 ## Example
-###  @app.route('/projects/')
+```
+@app.route('/projects/')
 def projects():
     return 'The project page'
-
+```
 Kode ini membuat halaman dengan alamat /projects/. Saat alamat itu dibuka, fungsi projects() dijalankan dan menampilkan teks The project page. Kalau kamu mengetik /projects tanpa garis miring, Flask otomatis mengalihkanmu ke /projects/.
-
-###  @app.route('/about')
+```
+@app.route('/about')
 def about():
     return 'The about page'
-
+```
 Kode ini membuat halaman dengan alamat /about. Saat alamat itu dibuka, fungsi about() dijalankan dan menampilkan teks The about page. Kalau kamu mengetik /about/ pakai garis miring, yang muncul error 404 "Not Found".
 
-###  /projects
-
+```
+/projects
+```
 Ini alamat projects yang diketik tanpa garis miring di akhir. Halamannya tetap bisa dibuka karena Flask mengalihkannya ke /projects/.
 
-###  /projects/
-
+```
+/projects/
+```
 Ini alamat resmi (kanonis) untuk halaman projects. Bentuknya mirip folder, jadi ada garis miring di akhir.
 
-###  /about/
-
+```
+/about/
+```
 Ini alamat yang tidak cocok dengan route /about. Bentuk resminya mirip nama berkas, jadi tidak pakai garis miring di akhir.
 
 ## Security and Privacy
