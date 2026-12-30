@@ -44,7 +44,7 @@ Meskipun dilindungi dengan PIN, mode debug tidak disarankan untuk digunakan pada
 - Perintah: flask --app hello run --debug.
 - Fungsi: Membantu mendeteksi kesalahan aplikasi.
 - Fitur tambahan: Auto reload dan debugger interaktif.
-- Alamat default: http://127.0.0.1:5000.
+
 
 ## Compability
 Mode debug dapat digunakan pada aplikasi Flask yang dijalankan melalui terminal dan menampilkan informasi kesalahan melalui browser.
