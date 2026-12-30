@@ -18,21 +18,18 @@ Aplikasi web dinamis juga butuh berkas statis, dan biasanya dari situlah berkas 
 - Nama berkas pada contoh = style.css
 
 ## Example
-
-###  url_for('static', filename='style.css')
-
+```
+url_for('static', filename='style.css')
+```
 Kode ini dipakai untuk membuat URL berkas style.css.
-
-###  'static'
-
+```
+'static'
+```
 Ini nama endpoint khusus untuk membuat URL berkas statis.
 
-###  static
-
-Folder ini dibuat di dalam package atau di sebelah modul.
-
-###  static/style.css
-
+```
+static/style.css
+```
 Di sinilah berkas style.css harus disimpan dalam sistem berkas.
 
 ## Technical Summary
