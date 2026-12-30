@@ -17,26 +17,26 @@ Ada proxy HTTP yang tidak mendukung sembarang metode HTTP atau metode yang lebih
 - Metode yang diizinkan = GET, HEAD, POST, DELETE, PUT, PATCH, OPTIONS
 
 ## Example
-
-### def __init__(self, app):
+```
+def __init__(self, app):
     self.app = app
-
+```
 Bagian ini menyimpan aplikasi yang dibungkus, supaya bisa dipanggil lagi nanti.
-
-###  method = environ.get('HTTP_X_HTTP_METHOD_OVERRIDE', '').upper()
+```
+method = environ.get('HTTP_X_HTTP_METHOD_OVERRIDE', '').upper()
 if method in self.allowed_methods:
     environ['REQUEST_METHOD'] = method
-
+```
 Kode ini membaca nilai header, lalu mengubahnya jadi huruf besar. Kalau nilainya ada di daftar yang diizinkan, metode request diganti dengan nilai itu.
-
-###  from flask import Flask
-
+```
+from flask import Flask
 app = Flask(__name__)
-
+```
 Kode ini mengimpor Flask, lalu membuat objek aplikasinya.
 
-###  app.wsgi_app = HTTPMethodOverrideMiddleware(app.wsgi_app)
-
+```
+app.wsgi_app = HTTPMethodOverrideMiddleware(app.wsgi_app)
+```
 Kode ini membungkus aplikasi dengan middleware, jadi metodenya bisa diganti sebelum request sampai ke Flask.
 
 ## Technical Summary
