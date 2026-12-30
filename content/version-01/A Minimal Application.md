@@ -22,21 +22,29 @@ Untuk membuat aplikasi Flask yang paling sederhana, kita perlu mengimpor kelas F
 - --host : Digunakan untuk menentukan alamat jaringan server.
 - 
 ## Example
-###  from flask import Flask 
+```
+from flask import Flask 
+```
 Kode ini digunakan untuk mengimpor kelas Flask agar dapat digunakan dalam pembuatan aplikasi web.
 
-###  app = Flask(__name__)
+```
+app = Flask(__name__)
+```
 Kode ini digunakan untuk membuat aplikasi Flask. Variabel __name__ membantu Flask menentukan lokasi modul aplikasi.
-
-###  @app.route("/")
+```
+@app.route("/")
 def hello_world():
     return "<p>Hello, World!</p>"
+```
 Kode ini digunakan untuk menentukan halaman utama dan menampilkan pesan Hello, World! pada browser.
-
-###  flask --app hello run
+```
+flask --app hello run
+```
 Perintah ini dijalankan melalui terminal untuk membuka aplikasi hello.py di alamat http://127.0.0.1:5000.
 
-###  flask run --host=0.0.0.0
+```
+flask run --host=0.0.0.0
+```
 Perintah ini digunakan agar server pengembangan dapat menerima koneksi dari perangkat lain dalam jaringan.
 
 ## Security and Privacy
