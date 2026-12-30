@@ -20,7 +20,7 @@ Untuk membuat aplikasi Flask yang paling sederhana, kita perlu mengimpor kelas F
 - hello_world() : Fungsi yang menampilkan pesan pada browser.
 - --app : Digunakan untuk menentukan nama aplikasi yang akan dijalankan.
 - --host : Digunakan untuk menentukan alamat jaringan server.
-- 
+
 ## Example
 ```
 from flask import Flask 
